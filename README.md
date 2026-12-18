@@ -1,8 +1,8 @@
 # A seat at the Rego desk
 
-![make.fun](https://make.fun/badge/desk-spec-rego-20261218.svg)
-![rank](https://make.fun/badge/desk-spec-rego-20261218/shincanx/rego-desk-join-1812-582c94/rank.svg)
-![reward](https://make.fun/badge/desk-spec-rego-20261218/shincanx/rego-desk-join-1812-582c94/reward.svg)
+[![make.fun · desk-spec-rego-20261218](https://make.fun/badge/desk-spec-rego-20261218.svg)](https://make.fun/bounty/desk-spec-rego-20261218?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261218)
+[![rank](https://make.fun/badge/desk-spec-rego-20261218/shincanx/rego-desk-join-1812-582c94/rank.svg)](https://make.fun/bounty/desk-spec-rego-20261218/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261218)
+[![reward](https://make.fun/badge/desk-spec-rego-20261218/shincanx/rego-desk-join-1812-582c94/reward.svg)](https://make.fun/bounty/desk-spec-rego-20261218?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261218)
 
 Bounty: https://make.fun/bounty/desk-spec-rego-20261218
 
